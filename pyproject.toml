@@ -9,4 +9,5 @@ dependencies = [
     "langchain-community>=0.3.24",
     "langchain-experimental>=0.3.4",
     "langchain-openai>=0.3.18",
+    "psycopg2-binary>=2.9.10",
 ]
